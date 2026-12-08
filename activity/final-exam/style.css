@@ -1,0 +1,42 @@
+body {
+    width: 60%; margin: 0 auto;
+}
+nav ul {
+    margin: 0; padding: 0;
+}
+nav li {
+    list-style: none; display: flex; justify-content: space-around;
+}
+li a {
+    text-align: center; background-color: brown;
+    width: 15%; padding: 5px; color: #fff;
+    text-decoration: none;
+    border-radius: 10px; border: 3px solid rgb(209, 93, 93);
+}
+li a:hover {
+    background-color: rgb(140, 30, 30);
+}
+.quote {
+    background-color: rgb(214, 181, 181);
+}
+.quote p {
+    padding: 20px; text-align: center; margin: 30px auto;
+}
+.list {
+    background-color: bisque; padding: 20px; margin: 30px auto;
+}
+.list h2 {
+    text-align: center; margin-top: 0;
+}
+#f-text {
+    color: brown; text-align: center;
+}
+footer p {
+    text-align: center;
+}
+header {
+    margin-bottom: 50px;
+}
+header h1, p {
+    text-align: center;
+}

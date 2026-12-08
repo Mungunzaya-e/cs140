@@ -1,0 +1,575 @@
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url("EndysHandwriting-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+    background-color: #fff;
+    font-family: 'MyCustomFont';
+    background-image: url(images/floral-bg.jpe);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+}
+
+.wrapper {
+    width: 95%;
+    max-width: 960px;
+    background-color: white;
+    margin: 0 auto;
+}
+
+main {
+    background-color: white;
+    background-image: url(images/bg-1.jpeg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    padding: 20px;
+    position: relative;
+    anchor-name: --frame;
+    height: fit-content;
+    
+}
+
+footer {
+    text-align: center;
+    font-size: 16pt;
+    background-color: #fff;
+    padding: 20px;
+}
+
+nav li a {
+    display: inline-block;
+    width: 12%;
+    background-image: url(images/nav-box.jpeg);
+    background-size: 100% 100%;
+    padding: 10px;
+    font-size: 130%;
+    color: #000;
+    text-decoration: none;
+    text-align: center;
+    font-size: 16pt;
+}
+
+nav li a:hover {
+    background-image: url(images/nav-box-2.jpeg);
+}
+
+nav li {
+    display: flex;
+    margin: 20px 10px;
+    justify-content: space-around;
+
+}
+
+nav ul {
+    padding: 0;
+    margin: 30px auto;
+}
+
+.home-hero, .story-hero {
+    width: 100%;
+}
+
+.home-text {
+    background-image: url(images/home-1-speech.jpe);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 20px;
+    position: fixed;
+    position-anchor: --frame;
+    top: calc(anchor(top) + anchor-size(height) * 0.1);
+    left: calc(anchor(left) + anchor-size(width) * 0.1);
+    font-size: 5.5vw;
+    width: calc(anchor-size(width)/3);
+    text-align: center;
+}
+
+.home-text2 {
+    display: none;
+    background-image: url(images/home-2-speech.jpe);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 50px 40px 40px;
+    position: fixed;
+    position-anchor: --frame;
+    top: calc(anchor(top) + anchor-size(height) * 0.6);
+    left: calc(anchor(left) + anchor-size(width) * 0.1);
+    font-size: 3vw;
+    width: calc(anchor-size(width)/2);
+    text-align: center;
+}
+
+header {
+    background-color: #fff;
+    padding-top: 20px;
+    margin-top: 0;
+}
+
+.logo {
+    display: block;
+    margin: 0 auto;
+    width: 24vw;
+    min-width: 200px;
+}
+
+form {
+    width: 60%;
+    margin: 0 auto;
+}
+
+
+.personal input {
+    width: 80%;
+    border: none;
+    background-image: url(images/long-text.jpe);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 12px;
+    display: block;
+    margin-left: 5%;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+}
+
+fieldset {
+    padding: 20px 40px 10px;
+    border: 1px dashed #bbb;
+    border-radius: 15px;
+    margin: 30px 0;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.field2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.field3 {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+.field3 p {
+    grid-column: 1/3;
+    margin: 5px 0;
+}
+
+.field3 input {
+    justify-self: end;
+    margin-right: 15px;
+    margin-bottom: 12px;
+    accent-color: #888;
+}
+
+#rate {
+    accent-color: #888;
+}
+
+.feed label {
+    margin-bottom: 10px;
+}
+
+textarea {
+    background-image: url(images/comment-box.jpe);
+    background-size: 100% 100%;
+    border: none;
+    width: 75%;
+    height: 200px;
+    margin-left: 16%;
+    padding: 15px;
+}
+
+.field2, .field3 {
+    margin-bottom: 30px;
+}
+
+label, .field3 p {
+    font-size: 18pt;
+}
+
+legend {
+    font-size: 20pt;
+}
+
+#nav-opener {
+    display: none;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer img {
+    width: 40px;
+}
+
+footer p {
+    font-size: clamp(13pt, 3vw, 16pt);
+}
+
+#next, #s-next {
+    border: none;
+    background-color: none;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    position-anchor: --frame;
+    width: calc(anchor-size(width)/10);
+    top: calc(anchor(bottom) - anchor-size(height) * 0.12);
+    left: calc(anchor(right) - anchor-size(width) * 0.16);
+    background-color: #fff;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #ffff;
+}
+
+#next img, #s-next img {
+    width: 100%;
+}
+
+#next img:hover, #s-next img:hover {
+    cursor: pointer;
+    opacity: 90%;
+}
+
+#next img:active, #s-next img:active {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.prod {
+    display: flex;
+    flex-direction: column;
+}
+
+td img {
+    width: 12vw;
+    margin: 0 auto;
+    border-radius: 10%;
+}
+
+table {
+    font-size: 16pt;
+    width: 80%;
+    text-align: center;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+    border-bottom: 1px dashed #0003;
+}
+
+td p {
+    margin: 10px 0 0 0;
+}
+
+tr:last-child td {
+    border: none;
+}
+
+.last {
+    border-bottom: none;
+}
+
+th {
+    font-size: 120%;
+}
+
+.story-text {
+    display: flex;
+    align-items: center;
+    background-image: url(images/story-speech.jpe);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 40px 60px 40px 40px;
+    position: fixed;
+    position-anchor: --frame;
+    top: calc(anchor(top) + anchor-size(height) * 0.08);
+    left: calc(anchor(left) + anchor-size(width) * 0.1);
+    font-size: 3vw;
+    width: calc(anchor-size(width)/2.5);
+    height: calc(anchor-size(height)/3);
+    text-align: center;
+}
+
+.contents {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+figure {
+    width: 35%;
+    background-image: url(images/frame.jpe);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding-bottom: 3%;
+    margin: 0 3% 10%;
+    transition: 0.1s;
+}
+
+figure img {
+    width: 90%;
+    margin: 4% 5%;
+}
+
+figcaption {
+    text-align: center;
+    font-size: max(10pt, 3.5vw);
+    padding: 0 5%;
+}
+
+small {
+    display: block;
+    text-align: center;
+
+}
+
+h1 {
+    text-align: center;
+    font-size: 8vw;
+    font-weight: normal;
+}
+
+.cont-main {
+    background-image: url(images/frame.jpe);
+    background-size: 100% 100%;
+}
+
+.ref {
+    text-decoration: none;
+    color: #888;
+    transition: 0.1s;
+}
+
+.ref:hover {
+    color: #bbb;
+}
+
+figure:hover {
+    scale: 103%;
+}
+
+.side-char {
+    display: none;
+}
+
+#form-btn {
+    font-family: 'MyCustomFont';
+    display: block;
+    margin: 0 auto 30px;
+    background-image: url(images/button-2.jpe);
+    background-size: 100% 100%;
+    width: 120px;
+    height: 40px;
+    color: #fff;
+    border: none;
+    font-size: 18pt;
+}
+
+#form-btn:hover {
+    cursor: pointer;
+    background-image: url(images/button-21.jpe);
+}
+
+
+@media screen and (max-width: 500px) {
+
+    body {
+        background-image: none;
+    }
+
+    #nav-opener {
+        position: absolute;
+        top: 40px;
+        left: 20px;
+        display: flex;
+        justify-content: flex-end;
+        padding-left: 5px;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    #nav-opener:hover {
+        cursor: pointer;
+    }
+
+    #nav-btn {
+        display: none;
+    }
+
+    #brgr {
+        margin-right: auto;
+    }
+
+    #nav-btn.active {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        justify-content: end;
+        margin-left: auto;
+        background-image: url(images/nav-box-col-2.jpe);
+        background-size: 100% 100%;
+    }
+
+    #nav-btn a.active {
+        background-image: none;
+    }
+
+    #nav-btn a {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    footer {
+        display: block;
+    }
+
+    footer img {
+        width: 35px;
+    }
+
+    .home-text {
+        width: calc(anchor-size(width)/3.5);
+    }
+
+    .home-text2 {
+        padding: 25px 25px 20px;
+        width: calc(anchor-size(width)/2.5);
+        font-size: 4vw;
+        top: calc(anchor(top) + anchor-size(height) * 0.58);
+    }
+
+    .nav-items {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    main {
+        background-image: url(images/frame.jpe);
+        background-size: 100% 100%;
+        height: fit-content;
+    }
+
+    .cont-main {
+        background-image: url(images/mobile-frame2.jpe);
+        background-size: 100% 100%;
+        height: fit-content;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14pt;
+        margin: 5px 5px;
+    }
+
+    .story-text {
+        text-fit: shrink consistent;
+        padding: 15px 22px 15px 15px;
+        top: calc(anchor(top) + anchor-size(height) * 0.15);
+        left: calc(anchor(left) + anchor-size(width) * 0.08);
+        width: calc(anchor-size(width)/2.5);
+        height: calc(anchor-size(width)/3.5);
+    }
+
+    .side-char {
+        display: none;
+    }
+
+    form {
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    textarea {
+        width: 90%;
+        height: 200px;
+        margin-left: 0;
+    }
+
+    .personal input {
+        background-image: url(images/input-text.jpe);
+    }
+
+    .connect-main {
+        background-image: url(images/mobile-frame.jpe);
+    }
+}
+
+
+@media screen and (min-width: 1000px) {
+
+    .wrapper {
+        width: 70%;
+    }
+
+    header img {
+        width: 16vw;
+    }
+
+    main {
+        height: fit-content;
+        padding: 25px;
+        background-size: 100% 100%;
+    }
+
+    .home-hero {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        object-fit: cover;
+    }
+
+    nav li a {
+        font-size: 18pt;
+        padding: 15px;
+    }
+
+    
+    .home-text {
+        padding: 40px;
+        font-size: 4.5vw;
+    }
+
+    figure {
+        width: 25%;
+        background-image: url(images/frame.jpe);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        padding-bottom: 3%;
+        margin: 0 3% 10%;
+    }
+
+    figcaption {
+        font-size: max(11pt, 1.8vw);
+    }
+
+    h1 {
+        font-size: 5vw;
+    }
+
+    .story-text {
+        padding: 55px 60px 55px 40px;
+    }
+
+    .side-char {
+        display: inline;
+        position: fixed;
+        position-anchor: --frame;
+        top: calc(anchor(bottom) - anchor-size(height) * 0.28);
+        left: calc(anchor(right) - anchor-size(width) * 0.3);
+        width: calc(anchor-size(width)/5);
+    }
+}

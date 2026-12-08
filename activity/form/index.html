@@ -6,12 +6,13 @@
     <title>Survey Form</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="../../endy_fav.png">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Student Survey Form</h1>
+    <h1 class="h1">Student Survey Form</h1>
     <main>
         
-        <form action="emungun@byuh.edu" method="post" enctype="text/plain" id="survey-form">
+        <form id="survey-form">
             <fieldset> 
                 <legend><h2>Personal Info:</h2></legend>
                 <div class="name">
@@ -85,7 +86,7 @@
                 </div>
             </fieldset>
             
-            <button type="submit">Submit</button>
+            <button type="button" id="btn">Submit</button>
         </form>
     </main>
 </body>
