@@ -444,6 +444,32 @@ video {
 .connect-main {
     background-image: url(images/frame.jpe);
     background-size: 100% 100%;
+    height: fit-content;
+}
+
+.form-submit {
+    display: none;
+    /* position: absolute;
+    top: 10px;
+    width: 100%; */
+}
+
+.form-submit .door {
+    width: 10%;
+    display: block;
+    margin: 20px;
+}
+
+.form-submit .plane {
+    width: 30%;
+    display: block;
+    margin: 40px auto;
+}
+
+.form-submit p {
+    font-size: 32pt;
+    text-align: center;
+    margin-top: 100px;
 }
 
 @media screen and (max-width: 500px) {

@@ -9,6 +9,12 @@ const storyBtn = document.getElementById("s-next");
 const sHeroImg = document.getElementById("story-hero");
 const storyTxt1 = document.getElementById("story-text");
 const storyTxt2 = document.getElementById("story-text2");
+
+const formBtn = document.getElementById("form-btn");
+const formDiv = document.getElementById("form-submit");
+const connect = document.getElementById("connect-form");
+const connectH1 = document.getElementById("connect-h1");
+
 let brgrCount = 0;
 
 brgr.addEventListener('click', () => {
@@ -27,6 +33,14 @@ brgr.addEventListener('click', () => {
         })
     });
     
+});
+
+formBtn.addEventListener('click', () => {
+    
+    formDiv.style.display = 'block';
+    connect.style.display = 'none';
+    formBtn.style.display = 'none';
+    connectH1.style.display = 'none';
 });
 
 if (homeBtn && heroImg && homeTxt1 && homeTxt2) {
@@ -79,4 +93,5 @@ if (storyBtn && sHeroImg && storyTxt1) {
         }
     })
 };
+
 
