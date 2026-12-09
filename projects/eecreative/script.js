@@ -35,13 +35,17 @@ brgr.addEventListener('click', () => {
     
 });
 
-formBtn.addEventListener('click', () => {
+if (formBtn) {
+    formBtn.addEventListener('click', () => {
     
-    formDiv.style.display = 'block';
-    connect.style.display = 'none';
-    formBtn.style.display = 'none';
-    connectH1.style.display = 'none';
-});
+        formDiv.style.display = 'block';
+        connect.style.display = 'none';
+        formBtn.style.display = 'none';
+        connectH1.style.display = 'none';
+    });
+};
+
+
 
 if (homeBtn && heroImg && homeTxt1 && homeTxt2) {
     homeBtn.addEventListener('click', () => {
