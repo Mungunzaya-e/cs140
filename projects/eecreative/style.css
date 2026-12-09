@@ -25,7 +25,7 @@ body {
 main {
     background-color: white;
     background-image: url(images/bg-1.jpeg);
-    background-size: 100%;
+    background-size: 100% 100%;
     background-repeat: no-repeat;
     padding: 20px;
     position: relative;
@@ -222,7 +222,6 @@ footer p {
 
 #next, #s-next {
     border: none;
-    background-color: none;
     padding: 0;
     margin: 0;
     position: fixed;
@@ -231,7 +230,6 @@ footer p {
     top: calc(anchor(bottom) - anchor-size(height) * 0.12);
     left: calc(anchor(right) - anchor-size(width) * 0.16);
     background-color: #fff;
-    -webkit-tap-highlight-color: transparent;
     background-color: #ffff;
 }
 
@@ -261,7 +259,7 @@ td img {
 }
 
 table {
-    font-size: 16pt;
+    font-size: 18pt;
     width: 80%;
     text-align: center;
     margin: 20px auto;
@@ -336,7 +334,6 @@ figcaption {
 small {
     display: block;
     text-align: center;
-
 }
 
 h1 {
@@ -386,6 +383,68 @@ figure:hover {
     background-image: url(images/button-21.jpe);
 }
 
+.connect-h1 {
+    display: block;
+    width: 60%;
+    margin: 25px auto 50px;
+}
+
+.pointer {
+    display: none;
+}
+
+.this {
+    background-image: none;
+}
+
+.project {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    width: 75%;
+    margin: 0 auto;
+    column-gap: 3.5%;
+}
+
+.project img {
+    grid-column: 1/2;
+    width: 90%;
+    grid-row: 2/3;
+}
+
+.project h1 {
+    grid-column: 1/3;
+}
+
+.project p {
+    grid-column: 2/3;
+    font-size: 2vw;
+    margin-top: 0;
+}
+
+video {
+    display: block;
+    width: 72%;
+    margin: 30px auto;
+    border: 2px dashed #bbb;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: #000;
+}
+
+.p-ref {
+    font-size: 14pt;
+    margin-bottom: 5%;
+}
+
+.prod-ref {
+    font-size: 12pt;
+    margin-bottom: 30px;
+}
+
+.connect-main {
+    background-image: url(images/frame.jpe);
+    background-size: 100% 100%;
+}
 
 @media screen and (max-width: 500px) {
 
@@ -400,7 +459,6 @@ figure:hover {
         display: flex;
         justify-content: flex-end;
         padding-left: 5px;
-        -webkit-tap-highlight-color: transparent;
     }
 
     #nav-opener:hover {
@@ -453,10 +511,6 @@ figure:hover {
         top: calc(anchor(top) + anchor-size(height) * 0.58);
     }
 
-    .nav-items {
-        -webkit-tap-highlight-color: transparent;
-    }
-
     main {
         background-image: url(images/frame.jpe);
         background-size: 100% 100%;
@@ -464,8 +518,7 @@ figure:hover {
     }
 
     .cont-main {
-        background-image: url(images/mobile-frame2.jpe);
-        background-size: 100% 100%;
+        background-image: none;
         height: fit-content;
     }
 
@@ -476,7 +529,7 @@ figure:hover {
     }
 
     .story-text {
-        text-fit: shrink consistent;
+        font-size: 12pt;
         padding: 15px 22px 15px 15px;
         top: calc(anchor(top) + anchor-size(height) * 0.15);
         left: calc(anchor(left) + anchor-size(width) * 0.08);
@@ -505,6 +558,76 @@ figure:hover {
 
     .connect-main {
         background-image: url(images/mobile-frame.jpe);
+    }
+
+    .connect-h1 {
+        display: block;
+        width: 90%;
+        margin: 15px auto 40px;
+    }
+
+    figure {
+        width: 90%;
+    }
+
+    figcaption {
+        font-size: 16pt;
+        margin-bottom: 10px;
+    }
+
+    figure small {
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-size: 28pt;
+        margin-top: 0;
+    }
+
+    .pointer {
+        display: inline;
+        width: 15px;
+        margin-right: 25px;
+    }
+
+    .project img {
+        display: block;
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    .project p {
+        width: 90%;
+        margin: 50px auto;
+        font-size: 14.5pt;
+    }
+
+    video {
+        width: 85%;
+        border-radius: 15px;
+    }
+
+    .proj-text::first-letter {
+        float: left;
+        font-size: 2em;   /* Adjust size to fit 2 lines */
+        line-height: 0.85;
+        margin-left: 15px;  /* Prevents extra vertical gap */
+        margin-right: 4px;  /* Adds space between the letter and text */
+        margin-top: 4px;    /* Aligns the top of the letter with the first line */
+    }
+
+    .project h1, .products h1 {
+        margin-top: 20px;
+    }
+
+    .project {
+        width: 100%;
+        display: block;
+    }
+
+    .prod-ref {
+        font-size: 11pt;
+        margin: 30px auto 20px;
     }
 }
 

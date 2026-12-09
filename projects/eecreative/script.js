@@ -58,19 +58,19 @@ if (storyBtn && sHeroImg && storyTxt1) {
         // let clicked = storyBtn.classList.toggle('active');
         if (nextCount == 0) {
             sHeroImg.src = "images/story-2.jpe";
-            storyTxt1.textContent = "Working on different materials such as books, magazines, and all kinds of paper materials from different customers have inspired me to build my own business creating my own contents.";
+            storyTxt1.textContent = "Working on different books and magazines have inspired me to build my own business creating my own contents.";
             nextCount += 1;
         } else if (nextCount == 1) {
             sHeroImg.src = "images/story-2.jpe";
-            storyTxt1.textContent = "...";
+            storyTxt1.textContent = "I loved observing children's books, and their different styles of illustrations always intrigued me, and led me to explore my own illustration style.";
             nextCount += 1;
         } else if (nextCount == 2) {
             sHeroImg.src = "images/story-1.jpe";
-            storyTxt1.textContent = "..1";
+            storyTxt1.textContent = "I tried many different ideas since I was a teenager. And I first came up with this character style about 5 years ago until this final character came to life last year.";
             nextCount += 1;
         } else if (nextCount == 3) {
             sHeroImg.src = "images/story-3.jpe";
-            storyTxt1.textContent = "..2";
+            storyTxt1.textContent = "Though I designed my character based on myself, I also wanted other people to see themselves in it.";
             nextCount += 1;
         } else if (nextCount == 4) {
             sHeroImg.src = "images/story-1.jpe";
